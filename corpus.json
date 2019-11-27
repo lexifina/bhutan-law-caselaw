@@ -1,0 +1,11 @@
+{
+  "path": "bhutan/national/caselaw",
+  "name": "Bhutan: case law",
+  "language": "en,dz",
+  "kind": "judgments",
+  "history": "in-force",
+  "in_force_trailer": "In-force",
+  "corpus": "bt/national/caselaw",
+  "coverage": "11 Supreme Court and High Court judgments published by the Judiciary of Bhutan, one file and one commit each, dated the day of the judgment",
+  "record_note": "Court decisions, not laws. Published by Lexifina for free, non-commercial public access, with the source named. The terms the decisions are reused under are in LICENSE."
+}
